@@ -1,0 +1,514 @@
+{
+    "data/H2R_organized_fix_new/1013_train_beat_drum": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_close_basket_with_lid": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_drag_badminton_racket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_drag_block_to_luncheon_meat": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_drag_brush": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_drag_shovel_to_cup": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_drag_toy_to_car": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_flip_the_block_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_flip_the_block_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_flip_the_cocowater": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_badminton_racket_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_badminton_racket_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_badminton_racket_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_bagel_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_bagel_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_basket_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_basket_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_blue_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_baguette_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_blackboard_eraser_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_blackboard_eraser_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_blackboard_erasers_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_brush_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_brush_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cake_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cake_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cake_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_9": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_6": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_8": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_7": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_basket_5": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_blue_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_white_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_car_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cocowater_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cocowater_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cocowater_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_basket_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_blue_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_white_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_croissant_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cup_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_cup_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_flash_stick_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_flash_stick_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_flash_stick_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_fruit_juice_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_fruit_juice_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_fruit_juice_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_handheld_fan_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_handheld_fan_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_basket_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_ladle_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_luncheon_meat_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_luncheon_meat_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_massage_hammer_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_massage_hammer_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_massage_hammer_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_mouthwash_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_notebook_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_fish_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_fish_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_fish_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_rake_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_rake_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_plastic_rake_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shampoo_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_white_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_shower_gel_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket_5": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_basket_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_blue_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_purple_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_toy_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_tray_and_place_in_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pick_tray_and_place_in_white_basket": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pour_sauce_from_gray_bowl_to_another_bowl_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pour_sauce_from_gray_bowl_to_another_bowl_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pour_sauce_from_ladle_to_bowl": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_pour_sauce_from_ladle_to_gray_bowl": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_push_the_plastic_starfish_with_plastic_rack_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_push_the_plastic_starfish_with_plastic_rack": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_scoop_the_bowl_with_ladle_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_scoop_the_bowl_with_ladle_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_scoop_the_bowl_with_ladle_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_scoop_the_bowl_with_ladle_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_scoop_the_plate_with_ladle": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stack_block_4": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stack_block_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stack_block_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stack_block_5": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stir_the_bowl_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stir_the_bowl_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stir_the_gray_bowl": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_stir_the_tray": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_plate_2": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_plate_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_plate": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_plate_1": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_storage_tray_3": [
+        "images",
+        "side_images"
+    ],
+    "data/H2R_organized_fix_new/1013_train_wipe_the_storage_tray_1": [
+        "images",
+        "side_images"
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "beat drum": "data/H2R_organized_fix_new/1013_train_beat_drum/1/task_paths_merged.json",
+    "pick shovel and place in basket": "data/H2R_organized_fix_new/1013_train_pick_shovel_and_place_in_basket_2/3/task_paths_merged.json",
+    "stir the bowl": "data/H2R_organized_fix_new/1013_train_stir_the_bowl_1/3/task_paths_merged.json",
+    "wipe the plate": "data/H2R_organized_fix_new/1013_train_wipe_the_plate/1/task_paths_merged.json",
+    "pour sauce from gray bowl to another bowl": "data/H2R_organized_fix_new/1013_train_pour_sauce_from_gray_bowl_to_another_bowl_1/1/task_paths_merged.json",
+    "drag shovel to cup": "data/H2R_organized_fix_new/1013_train_drag_shovel_to_cup/1/task_paths_merged.json"
+}

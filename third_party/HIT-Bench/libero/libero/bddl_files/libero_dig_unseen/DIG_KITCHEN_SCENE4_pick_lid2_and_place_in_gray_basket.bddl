@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language close basket with lid)
+    (:regions
+      (gray_basket_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.13 0.22999999999999998 -0.11 0.25)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (lid2_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.12 -0.17 -0.1 -0.15)
+            )
+          )
+          (:yaw_rotation (
+              (2.07 1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    gray_basket_1 - gray_basket
+    lid2_1 - lid2
+  )
+
+  (:obj_of_interest
+    lid2_1
+    gray_basket_1
+  )
+
+  (:init
+    (On gray_basket_1 kitchen_table_gray_basket_init_region)
+    (On lid2_1 kitchen_table_lid2_init_region)
+  )
+
+  (:goal
+    (And (Closebasket lid2_1 gray_basket_1))
+  )
+
+)

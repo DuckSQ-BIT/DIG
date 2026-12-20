@@ -1,0 +1,10 @@
+{
+    "pour sauce from bowl to plate":"data/H2R_organized_H256_unseen/1013_train_pour_sauce_from_bowl_to_plate/1/task_paths.json",
+    "pick lid2 and place in gray basket":"data/H2R_organized_H256_unseen/1013_train_close_basket_with_lid_2/1/task_paths.json",
+    "push the plastic starfish with plastic rack":"data/H2R_organized_fix_new/1013_train_push_the_plastic_starfish_with_plastic_rack/1/task_paths_merged.json",
+    "flip the block":"data/H2R_organized_H256_unseen/1013_train_flip_the_block_2/1/task_paths.json",
+    "pick car and place in basket":"data/H2R_organized_H256_unseen/1013_train_pick_car_and_place_in_basket_3/1/task_paths.json",
+    "stack block":"data/H2R_organized_H256_unseen/1013_train_stack_block_1/1/task_paths.json",
+    "stir the plate":"data/H2R_organized_H256_unseen/1013_train_stir_the_plate/1/task_paths.json",
+    "wipe the storage tray":"data/H2R_organized_H256_unseen/1013_train_wipe_the_storage_tray_2/1/task_paths.json"
+}

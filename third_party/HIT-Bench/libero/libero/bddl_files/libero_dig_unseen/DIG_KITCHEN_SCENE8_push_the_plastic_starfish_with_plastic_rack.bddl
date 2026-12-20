@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language push the plastic starfish with plastic rack)
+    (:regions
+      (plastic_rake_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (plastic_starfish_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    plastic_rake_1 - plastic_rake
+    plastic_starfish_1 - plastic_starfish
+  )
+
+  (:obj_of_interest
+    plastic_rake_1
+    plastic_starfish_1
+  )
+
+  (:init
+    (On plastic_rake_1 kitchen_table_plastic_rake_init_region)
+    (On plastic_starfish_1 kitchen_table_plastic_starfish_init_region)
+  )
+
+  (:goal
+    (And (Push plastic_rake_1 plastic_starfish_1))
+  )
+
+)

@@ -1,0 +1,107 @@
+<?xml version="1.0" ?>
+<mujoco model="plastic_rake_model">
+    <asset>
+        <!-- 可视化 mesh -->
+        <mesh name="plastic_rake_mesh" file="meshes/plastic_rake/model.obj" scale="1 1 1"/>
+        <texture file="meshes/plastic_rake/mesh.png" name="tex-plastic_rake" type="2d"/>
+        <material name="plastic_rake_material" reflectance="0.5" texrepeat="1 1" texture="tex-plastic_rake" texuniform="true"/>
+        <mesh name="convex_0" file="meshes/plastic_rake/convex_0.obj" scale="1 1 1"/>
+        <mesh name="convex_1" file="meshes/plastic_rake/convex_1.obj" scale="1 1 1"/>
+        <mesh name="convex_10" file="meshes/plastic_rake/convex_10.obj" scale="1 1 1"/>
+        <mesh name="convex_11" file="meshes/plastic_rake/convex_11.obj" scale="1 1 1"/>
+        <mesh name="convex_12" file="meshes/plastic_rake/convex_12.obj" scale="1 1 1"/>
+        <mesh name="convex_13" file="meshes/plastic_rake/convex_13.obj" scale="1 1 1"/>
+        <mesh name="convex_14" file="meshes/plastic_rake/convex_14.obj" scale="1 1 1"/>
+        <mesh name="convex_15" file="meshes/plastic_rake/convex_15.obj" scale="1 1 1"/>
+        <mesh name="convex_16" file="meshes/plastic_rake/convex_16.obj" scale="1 1 1"/>
+        <mesh name="convex_17" file="meshes/plastic_rake/convex_17.obj" scale="1 1 1"/>
+        <mesh name="convex_18" file="meshes/plastic_rake/convex_18.obj" scale="1 1 1"/>
+        <mesh name="convex_19" file="meshes/plastic_rake/convex_19.obj" scale="1 1 1"/>
+        <mesh name="convex_2" file="meshes/plastic_rake/convex_2.obj" scale="1 1 1"/>
+        <mesh name="convex_20" file="meshes/plastic_rake/convex_20.obj" scale="1 1 1"/>
+        <mesh name="convex_21" file="meshes/plastic_rake/convex_21.obj" scale="1 1 1"/>
+        <mesh name="convex_22" file="meshes/plastic_rake/convex_22.obj" scale="1 1 1"/>
+        <mesh name="convex_23" file="meshes/plastic_rake/convex_23.obj" scale="1 1 1"/>
+        <mesh name="convex_24" file="meshes/plastic_rake/convex_24.obj" scale="1 1 1"/>
+        <mesh name="convex_25" file="meshes/plastic_rake/convex_25.obj" scale="1 1 1"/>
+        <mesh name="convex_26" file="meshes/plastic_rake/convex_26.obj" scale="1 1 1"/>
+        <mesh name="convex_27" file="meshes/plastic_rake/convex_27.obj" scale="1 1 1"/>
+        <mesh name="convex_28" file="meshes/plastic_rake/convex_28.obj" scale="1 1 1"/>
+        <mesh name="convex_29" file="meshes/plastic_rake/convex_29.obj" scale="1 1 1"/>
+        <mesh name="convex_3" file="meshes/plastic_rake/convex_3.obj" scale="1 1 1"/>
+        <mesh name="convex_30" file="meshes/plastic_rake/convex_30.obj" scale="1 1 1"/>
+        <mesh name="convex_31" file="meshes/plastic_rake/convex_31.obj" scale="1 1 1"/>
+        <mesh name="convex_32" file="meshes/plastic_rake/convex_32.obj" scale="1 1 1"/>
+        <mesh name="convex_33" file="meshes/plastic_rake/convex_33.obj" scale="1 1 1"/>
+        <mesh name="convex_34" file="meshes/plastic_rake/convex_34.obj" scale="1 1 1"/>
+        <mesh name="convex_35" file="meshes/plastic_rake/convex_35.obj" scale="1 1 1"/>
+        <mesh name="convex_36" file="meshes/plastic_rake/convex_36.obj" scale="1 1 1"/>
+        <mesh name="convex_37" file="meshes/plastic_rake/convex_37.obj" scale="1 1 1"/>
+        <mesh name="convex_38" file="meshes/plastic_rake/convex_38.obj" scale="1 1 1"/>
+        <mesh name="convex_39" file="meshes/plastic_rake/convex_39.obj" scale="1 1 1"/>
+        <mesh name="convex_4" file="meshes/plastic_rake/convex_4.obj" scale="1 1 1"/>
+        <mesh name="convex_40" file="meshes/plastic_rake/convex_40.obj" scale="1 1 1"/>
+        <mesh name="convex_41" file="meshes/plastic_rake/convex_41.obj" scale="1 1 1"/>
+        <mesh name="convex_42" file="meshes/plastic_rake/convex_42.obj" scale="1 1 1"/>
+        <mesh name="convex_43" file="meshes/plastic_rake/convex_43.obj" scale="1 1 1"/>
+        <mesh name="convex_5" file="meshes/plastic_rake/convex_5.obj" scale="1 1 1"/>
+        <mesh name="convex_6" file="meshes/plastic_rake/convex_6.obj" scale="1 1 1"/>
+        <mesh name="convex_7" file="meshes/plastic_rake/convex_7.obj" scale="1 1 1"/>
+        <mesh name="convex_8" file="meshes/plastic_rake/convex_8.obj" scale="1 1 1"/>
+        <mesh name="convex_9" file="meshes/plastic_rake/convex_9.obj" scale="1 1 1"/>
+    </asset>
+    <worldbody>
+        <body>
+            <body name="object">
+                <geom pos="0 0 0" mesh="plastic_rake_mesh" type="mesh" euler="0 0 0" solref="0.001 1" material="plastic_rake_material" conaffinity="0" contype="0" group="1" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_0" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_1" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_10" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_11" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_12" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_13" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_14" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_15" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_16" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_17" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_18" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_19" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_2" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_20" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_21" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_22" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_23" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_24" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_25" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_26" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_27" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_28" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_29" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_3" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_30" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_31" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_32" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_33" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_34" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_35" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_36" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_37" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_38" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_39" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_4" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_40" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_41" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_42" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_43" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_5" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_6" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_7" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_8" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_9" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+            </body>
+        <site rgba="0 0 0 0" size="0.001" pos="0 0 -0.02" name="bottom_site"/>
+        <site rgba="0 0 0 0" size="0.001" pos="0 0 0.075" name="top_site"/>
+        <site rgba="0 0 0 0" size="0.001" pos="0.025 0.025 0" name="horizontal_radius_site"/>
+        </body>
+    </worldbody>
+</mujoco>

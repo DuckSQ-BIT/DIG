@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language wipe the storage tray)
+    (:regions
+      (brush3_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (tray6_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    brush3_1 - brush3
+    tray6_1 - tray6
+  )
+
+  (:obj_of_interest
+    brush3_1
+    tray6_1
+  )
+
+  (:init
+    (On brush3_1 kitchen_table_brush3_init_region)
+    (On tray6_1 kitchen_table_tray6_init_region)
+  )
+
+  (:goal
+    (And (Wipe brush3_1 tray6_1))
+  )
+
+)

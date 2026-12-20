@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language pick car and place in basket)
+    (:regions
+      (car7_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.13 -0.16 -0.11 -0.13999999999999999)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (blue_basket2_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.08 0.09 0.039999999999999994 0.21)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    car7_1 - car7
+    blue_basket2_1 - blue_basket2
+  )
+
+  (:obj_of_interest
+    car7_1
+    blue_basket2_1
+  )
+
+  (:init
+    (On car7_1 kitchen_table_car7_init_region)
+    (On blue_basket2_1 kitchen_table_blue_basket2_init_region)
+  )
+
+  (:goal
+    (And (In car7_1 blue_basket2_1))
+  )
+
+)

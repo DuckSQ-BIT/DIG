@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language stir the plate)
+    (:regions
+      (plate1_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (stick1_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.1 0.06 0.1 0.18)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    plate1_1 - plate1
+    stick1_1 - stick1
+  )
+
+  (:obj_of_interest
+    stick1_1
+    plate1_1
+  )
+
+  (:init
+    (On plate1_1 kitchen_table_plate1_init_region)
+    (On stick1_1 kitchen_table_stick1_init_region)
+  )
+
+  (:goal
+    (And (Stir stick1_1 plate1_1))
+  )
+
+)

@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language pick shovel and place in basket)
+    (:regions
+      (shovel2_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.16 0.15 -0.13999999999999999 0.17)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (white_basket_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.09999999999999999 -0.14 -0.08 -0.12000000000000001)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    shovel2_1 - shovel2
+    white_basket_1 - white_basket
+  )
+
+  (:obj_of_interest
+    shovel2_1
+    white_basket_1
+  )
+
+  (:init
+    (On shovel2_1 kitchen_table_shovel2_init_region)
+    (On white_basket_1 kitchen_table_white_basket_init_region)
+  )
+
+  (:goal
+    (And (In shovel2_1 white_basket_1))
+  )
+
+)

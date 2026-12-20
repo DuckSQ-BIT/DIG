@@ -1,0 +1,4 @@
+benchmark_root: ../libero/libero
+assets: ../libero/libero/assets
+bddl_files: ../libero/libero/bddl_files
+init_states: ../libero/libero/init_files

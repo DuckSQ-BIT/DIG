@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# DIG data, checkpoints, run outputs and local caches
+/data/
+/checkpoints/
+/outputs/
+*.nbc
+*.nbi
+/wandb/
+*.safetensors
+*.pt
+*.pth

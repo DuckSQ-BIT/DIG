@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language stack block)
+    (:regions
+      (block2_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.001 0.199 0.001 0.201)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+      (block4_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (-0.001 -0.201 0.001 -0.199)
+            )
+          )
+          (:yaw_rotation (
+              (0.0 0.0)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    block2_1 - block2
+    block4_1 - block4
+  )
+
+  (:obj_of_interest
+    block2_1
+    block4_1
+  )
+
+  (:init
+    (On block2_1 kitchen_table_block2_init_region)
+    (On block4_1 kitchen_table_block4_init_region)
+  )
+
+  (:goal
+    (And (On block2_1 block4_1))
+  )
+
+)

@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<mujoco model="car7_model">
+    <asset>
+        <!-- 可视化 mesh -->
+        <mesh name="car7_mesh" file="meshes/car7/model.obj" scale="1 1 1"/>
+        <texture file="meshes/car7/mesh.png" name="tex-car7" type="2d"/>
+        <material name="car7_material" reflectance="0.5" texrepeat="1 1" texture="tex-car7" texuniform="true"/>
+        <mesh name="convex_0" file="meshes/car7/convex_0.obj" scale="1 1 1"/>
+        <mesh name="convex_1" file="meshes/car7/convex_1.obj" scale="1 1 1"/>
+        <mesh name="convex_2" file="meshes/car7/convex_2.obj" scale="1 1 1"/>
+        <mesh name="convex_3" file="meshes/car7/convex_3.obj" scale="1 1 1"/>
+        <mesh name="convex_4" file="meshes/car7/convex_4.obj" scale="1 1 1"/>
+        <mesh name="convex_5" file="meshes/car7/convex_5.obj" scale="1 1 1"/>
+        <mesh name="convex_6" file="meshes/car7/convex_6.obj" scale="1 1 1"/>
+        <mesh name="convex_7" file="meshes/car7/convex_7.obj" scale="1 1 1"/>
+    </asset>
+    <worldbody>
+        <body>
+            <body name="object">
+                <geom pos="0 0 0" mesh="car7_mesh" type="mesh" euler="0 0 0" solref="0.001 1" material="car7_material" conaffinity="0" contype="0" group="1" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_0" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_1" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_2" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_3" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_4" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_5" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_6" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+                <geom pos="0 0 0" mesh="convex_7" type="mesh" solimp="0.998 0.998 0.001" solref="0.001 1" euler="0 0 0" density="100" friction="0.95 0.3 0.1" group="0" rgba="0 0 0 0" condim="4"/>
+            </body>
+        <site rgba="0 0 0 0" size="0.001" pos="0 0 -0.02" name="bottom_site"/>
+        <site rgba="0 0 0 0" size="0.001" pos="0 0 0.075" name="top_site"/>
+        <site rgba="0 0 0 0" size="0.001" pos="0.025 0.025 0" name="horizontal_radius_site"/>
+        </body>
+    </worldbody>
+</mujoco>

@@ -1,0 +1,52 @@
+(define (problem LIBERO_Kitchen_Tabletop_Manipulation)
+  (:domain robosuite)
+  (:language pour sauce from gray bowl to another bowl)
+    (:regions
+      (bowl1_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (0.03 -0.23 0.05 -0.21)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+      (bowl3_init_region
+          (:target kitchen_table)
+          (:ranges (
+              (0.019999999999999997 0.16 0.04 0.18000000000000002)
+            )
+          )
+          (:yaw_rotation (
+              (-2.07 -1.07)
+            )
+          )
+      )
+    )
+
+  (:fixtures
+    kitchen_table - kitchen_table
+  )
+
+  (:objects
+    bowl1_1 - bowl1
+    bowl3_1 - bowl3
+  )
+
+  (:obj_of_interest
+    bowl1_1
+    bowl3_1
+  )
+
+  (:init
+    (On bowl1_1 kitchen_table_bowl1_init_region)
+    (On bowl3_1 kitchen_table_bowl3_init_region)
+  )
+
+  (:goal
+    (And (Pour bowl1_1 bowl3_1))
+  )
+
+)
