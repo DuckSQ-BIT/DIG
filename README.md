@@ -21,7 +21,7 @@ This repository covers the **simulation** experiments on HIT-Bench with a Franka
 | Goal | Weights and tokenizers | Data | Entry point |
 | --- | --- | --- | --- |
 | Try the eight unseen tasks | DIG, vision tokenizer and Stage1 vocabulary | [Unseen archives](#unseen-evaluation-only) · 1.48 GB | [One trial per task](#evaluation) |
-| Evaluate all 14 tasks | Same as above | [Seen](#seen-evaluation-only) and [unseen](#unseen-evaluation-only) · 23.05 GB | [Multi-seed evaluation](#evaluation) |
+| Evaluate all 14 tasks | Same as above | [Seen](#seen-evaluation-only) and [unseen](#unseen-evaluation-only) · 23.05 GB | [Full evaluation](#evaluation) |
 | Train from the original initialization | [UniVLA checkpoint](#training-initialization) and vision tokenizer | [Full release](#full-release) · 175.09 GB | [Training](#training) |
 
 ## Setup
@@ -256,22 +256,18 @@ CUDA_VISIBLE_DEVICES=0 NUM_TRIALS=1 bash scripts/eval_unseen.sh checkpoints/DIG 
 CUDA_VISIBLE_DEVICES=0 NUM_TRIALS=1 bash scripts/eval_seen.sh checkpoints/DIG 7
 ```
 
-For the five-seed protocol, run both launchers without arguments.
+For one full evaluation, run 20 episodes per task. The Seen split has 6 tasks (120 episodes) and the Unseen split has 8 tasks (160 episodes).
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 bash scripts/eval_seen.sh
-CUDA_VISIBLE_DEVICES=0 bash scripts/eval_unseen.sh
+CUDA_VISIBLE_DEVICES=0 NUM_TRIALS=20 bash scripts/eval_seen.sh checkpoints/DIG 7
+CUDA_VISIBLE_DEVICES=0 NUM_TRIALS=20 bash scripts/eval_unseen.sh checkpoints/DIG 7
 ```
 
-The launchers default to GPU 0, 20 trials per task and seeds 7, 42, 123, 234 and 345. Pass a checkpoint and optional seeds to select a subset, for example `bash scripts/eval_unseen.sh checkpoints/DIG 7 42`.
+The evaluator selects **one human demonstration per task** and reuses it across that task's episodes. At each policy call, the predicted progress index recenters the four-frame reference window. We recommend a single GPU because changing the number of GPUs can change which demonstrations the evaluator selects.
 
-For each seed the evaluator samples **one human reference per task** and reuses it across that task's trials. At each policy call the predicted index recenters the four-frame window. Use a single GPU for the default evaluation protocol. With multiple GPUs, each process samples references independently, so changing the GPU count can change the selected videos. To run in parallel, supply a comma-separated list of numeric GPU IDs in `CUDA_VISIBLE_DEVICES`.
+> **Check for `Status: COMPLETE` in `evaluation_report.txt`** under `outputs/evaluation/` before using a success rate. The launcher can exit with code `0` even if a task was skipped or an episode was interrupted. If the report says `INCOMPLETE`, check its warnings and the `EVAL_WARNING` entries in the rank logs.
 
-Reports are saved under `outputs/evaluation/<timestamp>_<split>_<step>_<seed>/`. When you request multiple seeds, the launcher writes `outputs/evaluation/<timestamp>_<split>_<step>_summary.txt` with each seed's success count, the mean success rate and the sample standard deviation in percentage points. It computes these statistics from unrounded rates and only reports them when all requested seeds cover the same complete task list.
-
-> **Check each seed's `evaluation_report.txt` before using the results.** The launcher can exit with code `0` even if a task was skipped or an episode was interrupted. Look for `Status: COMPLETE`. At the default 20 trials per task, that means 6/6 tasks and 120 episodes for Seen, or 8/8 tasks and 160 episodes for Unseen.
-
-If the report says `INCOMPLETE`, check its warnings and the `EVAL_WARNING` entries in the rank logs. Each rank logs the selected reference, episode outcomes and per-task `GLOBAL_RESULT_LOG` records. Progress parsing warnings appear once per affected episode and preserve the original window update behavior.
+Each rank logs the selected reference, episode outcomes and per-task `GLOBAL_RESULT_LOG` records. Progress parsing warnings appear once per affected episode and preserve the original window update behavior.
 
 | Optional setting | Output |
 | --- | --- |
@@ -285,7 +281,7 @@ These switches are independent. For example, to save only rollout videos, run
 SAVE_VIDEOS=1 NUM_TRIALS=1 bash scripts/eval_unseen.sh checkpoints/DIG 7
 ```
 
-The evaluator skips tasks with missing mappings or unusable references. A normal timeout counts as a failed attempt. An interrupted episode is excluded from the trial count. Missing, duplicate or malformed results suppress the aggregate success rate. Worker failures and seeds with no valid episodes cause a nonzero exit after all seeds finish.
+The evaluator skips tasks with missing mappings or unusable references. A normal timeout counts as a failed attempt. An interrupted episode is excluded from the trial count. Missing, duplicate or malformed results suppress the success rate. The launcher returns a nonzero exit code if a worker fails or a run has no valid episodes.
 
 To check report generation without GPUs, model weights or data, run `python -m unittest discover -s tests` from the repository root.
 
