@@ -8,7 +8,7 @@ Qi Shao¹ · Guangyan Chen¹ · Pengyu Shen¹ · Zichen Zhou¹ · Xiaofan Li² �
 
 [Project website](https://ducksq-bit.github.io/DIG-website/) (coming soon) · Paper (coming soon) · [DIG policy](https://huggingface.co/Duck2151/DIG-Model/tree/main/DIG) · [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data)
 
-[Setup](#setup) · [Evaluation](#evaluation) · [Training](#training) · [Results](#simulation-results) · [Citation](#citation) · [Acknowledgements](#acknowledgements)
+[Setup](#setup) · [Evaluation](#evaluation) · [Training](#training) · [Citation](#citation) · [Acknowledgements](#acknowledgements) · [License](#license)
 
 DIG uses one human demonstration to guide a robot through a manipulation task. A person and a robot can move at different speeds. At each policy call, DIG predicts which frame in a four-frame demonstration window corresponds to the robot's next observation. It uses that prediction to move the window through the video.
 
@@ -23,30 +23,6 @@ This repository covers the **simulation** experiments on HIT-Bench with a Franka
 | Try the eight unseen tasks | DIG, vision tokenizer and Stage1 vocabulary | [Unseen archives](#unseen-evaluation-only) · 1.48 GB | [One trial per task](#evaluation) |
 | Evaluate all 14 tasks | Same as above | [Seen](#seen-evaluation-only) and [unseen](#unseen-evaluation-only) · 23.05 GB | [Multi-seed evaluation](#evaluation) |
 | Train from the original initialization | [UniVLA checkpoint](#training-initialization) and vision tokenizer | [Full release](#full-release) · 175.09 GB | [Training](#training) |
-
-## Simulation results
-
-The first column of results comes from Table 1 of the paper. The other columns summarize a separate single-GPU evaluation of the 600,000-step policy using the five default seeds. Each seed uses 20 initial states per task. Variation across seeds reflects, among other factors, the choice of human reference.
-
-| HIT-Bench split | Paper, Table 1 | Five-seed mean ± sample SD | Successful episodes across seeds |
-| --- | ---: | ---: | ---: |
-| Seen, 6 tasks | 83.3% | 78.83% ± 3.75 pp | 473 / 600 |
-| Unseen, 8 tasks | 66.3% | 63.00% ± 4.41 pp | 504 / 800 |
-
-<details>
-<summary>Success counts by seed and comparison with archived runs</summary>
-
-| Seed | Seen (out of 120) | Unseen (out of 160) |
-| ---: | ---: | ---: |
-| 7 | 101 | 107 |
-| 42 | 89 | 100 |
-| 123 | 95 | 109 |
-| 234 | 92 | 94 |
-| 345 | 96 | 94 |
-
-The archived single-run reports record 99/120 seen and 106/160 unseen successes. The seen report records 16/20 for *Pour bowl to bowl*, while Table 1 reports 17/20. The five-seed statistics above use the recorded episode counts without adjustment. Standard deviations are in percentage points.
-
-</details>
 
 ## Setup
 
@@ -289,7 +265,7 @@ CUDA_VISIBLE_DEVICES=0 bash scripts/eval_unseen.sh
 
 The launchers default to GPU 0, 20 trials per task and seeds 7, 42, 123, 234 and 345. Pass a checkpoint and optional seeds to select a subset, for example `bash scripts/eval_unseen.sh checkpoints/DIG 7 42`.
 
-For each seed the evaluator samples **one human reference per task** and reuses it across that task's trials. At each policy call the predicted index recenters the four-frame window. Use a single GPU to compare with the results above. With multiple GPUs, each process samples references independently, so changing the GPU count can change the selected videos. To run in parallel, supply a comma-separated list of numeric GPU IDs in `CUDA_VISIBLE_DEVICES`.
+For each seed the evaluator samples **one human reference per task** and reuses it across that task's trials. At each policy call the predicted index recenters the four-frame window. Use a single GPU for the default evaluation protocol. With multiple GPUs, each process samples references independently, so changing the GPU count can change the selected videos. To run in parallel, supply a comma-separated list of numeric GPU IDs in `CUDA_VISIBLE_DEVICES`.
 
 Reports are saved under `outputs/evaluation/<timestamp>_<split>_<step>_<seed>/`. When you request multiple seeds, the launcher writes `outputs/evaluation/<timestamp>_<split>_<step>_summary.txt` with each seed's success count, the mean success rate and the sample standard deviation in percentage points. It computes these statistics from unrounded rates and only reports them when all requested seeds cover the same complete task list.
 
@@ -334,11 +310,6 @@ We also thank the [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) an
 
 ## License
 
-The original source code contributed by the DIG authors is licensed under the
-[Apache License 2.0](LICENSE). Third-party code and simulation assets retain
-their respective terms. See [third-party notices](THIRD_PARTY_NOTICES.md)
-for component sources, modifications and licenses.
+We release the DIG source code, [model weights](https://huggingface.co/Duck2151/DIG-Model) and [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data) under the [Apache License 2.0](LICENSE). You may use, modify and redistribute them for research or commercial purposes under the terms of the license.
 
-The code license does not cover the separately distributed
-[DIG model weights](https://huggingface.co/Duck2151/DIG-Model) or
-[HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data).
+Third-party code and simulation assets retain their original licenses. See [Third-party notices](THIRD_PARTY_NOTICES.md) for details.
