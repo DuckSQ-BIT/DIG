@@ -6,7 +6,7 @@ Qi Shao¹ · Guangyan Chen¹ · Pengyu Shen¹ · Zichen Zhou¹ · Xiaofan Li² �
 
 ¹ Beijing Institute of Technology · ² Zhejiang University
 
-[Project website](https://ducksq-bit.github.io/DIG-website/) (coming soon) · Paper (coming soon) · [DIG policy](https://huggingface.co/Duck2151/DIG-Model/tree/main/DIG) · [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data)
+[Project website](https://ducksq-bit.github.io/DIG-website/) · [Paper](http://arxiv.org/abs/2612.39232) · [DIG policy](https://huggingface.co/Duck2151/DIG-Model/tree/main/DIG) · [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data)
 
 [Setup](#setup) · [Evaluation](#evaluation) · [Training](#training) · [Citation](#citation) · [Acknowledgements](#acknowledgements) · [License](#license)
 
