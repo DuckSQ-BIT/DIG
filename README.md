@@ -4,7 +4,7 @@
 
 Qi Shao¹ · Guangyan Chen¹ · Pengyu Shen¹ · Zichen Zhou¹ · Xiaofan Li² · Mingyu Zhang¹ · Yi Yang¹ · Yufeng Yue¹
 
-¹ Beijing Institute of Technology · ² Zhejiang University
+¹ Beijing Institute of Technology · ² X SQUARE ROBOT
 
 [Project website](https://ducksq-bit.github.io/DIG-website/) · [Paper](http://arxiv.org/abs/2612.39232) · [DIG policy](https://huggingface.co/Duck2151/DIG-Model/tree/main/DIG) · [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data)
 
