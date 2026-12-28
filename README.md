@@ -2,9 +2,11 @@
 
 **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning**
 
-Qi Shao¹ · Guangyan Chen¹ · Pengyu Shen¹ · Zichen Zhou¹ · Xiaofan Li² · Mingyu Zhang¹ · Yi Yang¹ · Yufeng Yue¹
+Qi Shao¹ · Guangyan Chen¹ · Pengyu Shen¹ · Zichen Zhou¹ · Xiaofan Li² · Mingyu Zhang¹ · Yi Yang¹ · Yufeng Yue¹†
 
 ¹ Beijing Institute of Technology · ² X SQUARE ROBOT
+
+† Corresponding author
 
 [Project website](https://ducksq-bit.github.io/DIG-website/) · [Paper](http://arxiv.org/abs/2612.39232) · [DIG policy](https://huggingface.co/Duck2151/DIG-Model/tree/main/DIG) · [HIT-Data](https://huggingface.co/datasets/Duck2151/HIT-Data)
 
